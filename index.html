@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>דידן נצח – תעלומת הספרייה הגדולה</title>
+<meta name="description" content="חדר בריחה היסטורי על משפט הספרים וניצחון ה׳ טבת תשמ״ז">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23331d0e'/><path d='M7 8h8v17H7zM17 8h8v17h-8z' fill='%23d9a94a'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Suez+One&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="view" aria-label="החדר"></canvas>
+<div id="fade"></div>
+<main id="game">
+  <div id="cross"></div>
+  <div id="stick"><i></i></div>
+  <header id="hud">
+    <div class="where"><b id="roomname"></b><small id="roomsub"></small></div>
+    <div class="goal"><b><small>עכשיו:</small><span id="goal"></span></b><span id="how"></span></div>
+    <div class="prog" title="התקדמות"><span id="bar"><i></i></span><small id="pct"></small><small id="time">00:00</small></div>
+    <nav><button id="bHint" title="רמז (H)" aria-label="רמז">💡</button><button id="bJournal" title="יומן (J)" aria-label="יומן">📖</button><button id="bMap" title="מפה (M)" aria-label="מפה">🗺️</button><button id="bMute" title="השתקה" aria-label="השתקה">🔊</button><button id="bPause" title="השהיה (Esc)" aria-label="השהיה">⏸</button></nav>
+  </header>
+  <div id="say" role="status" aria-live="polite"></div>
+  <footer id="tray"><div id="itemdesc" hidden></div><div id="inv" aria-label="מלאי"></div></footer>
+</main>
+<div id="focus" hidden></div>
+<div id="heldhint" hidden>לחץ כדי להניח · גרור כדי להטות</div>
+<div id="doctext" class="sr" aria-live="polite"></div>
+<div id="menu"></div>
+<div id="victory"></div>
+<div id="modals"></div>
+<div id="tip" hidden></div>
+<img id="ghost" alt="" hidden>
+<div id="loading"><h1>דידן נצח</h1><p id="loadtext">טוען…</p><span></span></div>
+<script src="vendor/three.bundle.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
